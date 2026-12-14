@@ -1,20 +1,34 @@
 # PermitPilot
 
-Multilingual (EN / DE / TR) question-answering assistant over **official**
-Austrian and EU immigration sources. It cites every claim, refuses when the
-sources don't answer, and will be measured with a published evaluation set.
+A learning and portfolio project: a bilingual (English / Turkish)
+question-answering assistant over official Austrian and EU immigration
+sources in English. The goal is an assistant that cites every claim,
+refuses when the sources don't answer, and is measured with a published
+evaluation set.
 
-> 🚧 Work in progress. Not legal advice.
+> 🚧 Work in progress.
+>
+> **Independent project.** Not affiliated with or endorsed by the
+> Austrian Federal Ministries (BMASGPK, BMI), the AMS, or the European Union.
+>
+> **Not legal advice.** Binding information is given only by the Public
+> Employment Service (AMS) and the residence authorities.
 
 ## Status
 - [ ] Ingestion: fetch + extract official pages
 - [ ] Chunking + embeddings + vector store
 - [ ] Naive RAG with citations
-- [ ] Evaluation set (60 questions) + baseline
+- [ ] Evaluation set + baseline
 - [ ] Hybrid retrieval + reranker + refusal gate
-- [ ] Multilingual + freshness + UI
+- [ ] Turkish questions + freshness + UI
 
-## License
-Code: MIT. Source texts belong to their original publishers
-(migration.gv.at, EUR-Lex, European Commission) and are not redistributed here.
+## Limitations
+- Only English-language sources are used. Some official information is
+  published only in German; questions about it will be refused.
 
+## Data and license
+- Code: MIT (see `LICENSE`).
+- Source texts belong to their publishers: BMASGPK/BMI (migration.gv.at)
+  and the Publications Office of the European Union (EUR-Lex). They are
+  not redistributed in this repository.
+- How sources are collected and used: see `docs/DATA_POLICY.md`.

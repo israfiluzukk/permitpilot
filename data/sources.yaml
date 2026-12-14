@@ -3,19 +3,21 @@
 
 - id: mig-vhq
   url: https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/very-highly-qualified-workers/
+  publisher: BMASGPK/BMI
   lang: en
   type: html
   topic: [red-white-red-card, points, job-seeker-visa]
 
 - id: mig-faq
   url: https://www.migration.gv.at/en/faq/
+  publisher: BMASGPK/BMI
   lang: en
   type: html
   topic: [faq]
 
 - id: eu-bluecard-dir
   url: https://eur-lex.europa.eu/eli/dir/2021/1883/oj
+  publisher: Publications Office of the European Union
   lang: en
   type: html
   topic: [eu-blue-card, law]
-  
